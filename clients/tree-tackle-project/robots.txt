@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://tree-tackle-project.netlify.app/sitemap.xml
